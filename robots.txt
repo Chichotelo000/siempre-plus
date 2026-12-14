@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# La exclusión de indexación se indica mediante meta robots y X-Robots-Tag.
