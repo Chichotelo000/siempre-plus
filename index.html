@@ -80,6 +80,24 @@
 .faq-page .shell{max-width:850px}
 @media(max-width:960px){.topbar .shell{flex-wrap:wrap}.site-nav{order:3;width:100%;justify-content:center;margin:0}.site-nav a{font-size:.8rem;padding:9px 10px}}
 @media(max-width:650px){.topbar .shell{gap:10px}.site-nav{overflow-x:auto;justify-content:flex-start;padding:2px 0 5px}.site-nav a{flex:0 0 auto;font-size:.78rem}.content-grid{grid-template-columns:1fr}.page-hero{padding:39px 0 31px}.content-section{padding:38px 0}.page-cta{padding-bottom:38px}}
+
+/* Experiencia de marca: testimonios de ejemplo y presentación editorial */
+.brand-ribbon{background:#eaf5ed;color:#315d4d;text-align:center;padding:8px 14px;font-size:.74rem;font-weight:700;letter-spacing:.04em}
+.review-intro{max-width:760px;margin:0 auto 28px;text-align:center}
+.review-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
+.review-stars{color:#b17b27;letter-spacing:.12em;font-size:1rem}
+.review-card blockquote{margin:0;color:var(--ink);font-size:1rem;line-height:1.65;font-weight:560}
+.review-person{display:flex;align-items:center;gap:11px;margin-top:auto;padding-top:7px}
+.review-avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--pale);color:var(--forest);font-weight:800}
+.review-person strong{display:block;font-size:.87rem}
+.review-person small{display:block;color:var(--muted);font-size:.76rem}
+.review-disclaimer{margin-top:20px;padding:13px 16px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--muted);font-size:.78rem}
+.trust-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.trust-stat{padding:18px;border-radius:17px;background:var(--pale);text-align:center}
+.trust-stat strong{display:block;font-size:1.45rem;color:var(--forest)}
+.trust-stat span{font-size:.78rem;color:var(--muted)}
+@media(max-width:760px){.review-grid{grid-template-columns:1fr}.trust-stats{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -92,7 +110,7 @@
 <symbol id="i-family" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"></circle><circle cx="18" cy="8" r="2.5"></circle><path d="M3 21v-3a6 6 0 0 1 12 0v3m2-8a5 5 0 0 1 5 5v3"></path><path d="M9 14v4m-2-2h4"></path></symbol>
 </defs></svg>
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<div class="prototype">Proyecto académico ESIC · Marca ficticia · No es una oferta comercial</div>
+<div class="brand-ribbon">Siempre+ · Protección que acompaña a tu familia</div>
 <header class="topbar"><div class="shell"><div class="brandgroup"><a aria-label="Siempre más, inicio" class="brand" href="#contenido"><svg aria-hidden="true" class="brandmark"><use href="#i-brand"></use></svg><span style="color:var(--ink)">Siempre<span>+</span></span></a><span class="branddesc">Seguros de vida para<br/> padres y madres</span></div><nav class="site-nav" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="plan.html">El plan</a><a href="acompanamiento.html">Acompañamiento</a><a href="confianza.html">Opiniones y confianza</a><a href="preguntas.html">Preguntas frecuentes</a></nav><a class="btn secondary" href="#contacto">Solicita información <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div></header>
 <main id="contenido">
 <section aria-labelledby="hero-title" class="hero"><div class="shell hero-grid">
@@ -111,7 +129,7 @@
 <section aria-labelledby="faq-title" class="faq" id="faq"><div class="shell"><h2 id="faq-title">Resolvemos tus dudas</h2><details><summary>¿En qué consiste la renta mensual?</summary><p>En el concepto de producto propuesto, complementaría el capital inicial tras un fallecimiento cubierto. Su importe, duración y beneficiarios dependerían de las condiciones de la futura póliza.</p></details><details><summary>¿Qué incluye el acompañamiento durante dos años?</summary><p>El modelo prevé seguimiento activo, orientación psicológica y educativa y coordinación familiar. Los servicios, la frecuencia y los límites deberían concretarse en la póliza antes de comercializarse.</p></details><details><summary>¿Tengo que contratar un seguro para solicitar información?</summary><p>No. La solicitud de información se plantea como un primer paso sin compromiso. Esta página es exclusivamente un prototipo y no tramita contrataciones.</p></details><details><summary>¿Qué diferencia este plan de un seguro de vida tradicional?</summary><p>El concepto combina una prestación económica con seguimiento familiar activo y apoyo especializado en duelo infantil y continuidad educativa. La propuesta no implica que estas coberturas sean exclusivas en el mercado.</p></details><div class="faq-end"><a class="btn secondary" href="#contacto">Descubre su plan de protección <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></a></div></div></section><section aria-labelledby="contact-title" class="lead-section" id="contacto"><div class="shell"><div class="lead-panel"><div><div class="eyebrow">Empieza por conocer tus opciones</div><h2 id="contact-title">Su futuro empieza con tu tranquilidad.</h2><p>Descubre qué protección se adaptaría a las necesidades de tu familia.</p><ul class="checks"><li><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg>Una propuesta centrada en tus hijos.</li><li><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg>Respaldo económico y acompañamiento especializado.</li><li><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg>Sin compromiso de contratación.</li></ul></div><div class="form-card"><h3>Descubre su plan de protección</h3><p id="demo-info">Prueba cómo sería una solicitud de información. Usa un teléfono ficticio, no tu número personal.</p>
 <form aria-describedby="demo-info" autocomplete="off" id="lead-form" method="post"><div class="field"><label for="telefono">Teléfono de prueba</label><input aria-describedby="phone-hint" autocomplete="off" id="telefono" inputmode="tel" maxlength="24" placeholder="Ej. 600 000 000" required="" type="tel"/><p class="fine" id="phone-hint">Entre 9 y 15 dígitos. No se guardará ni enviará.</p></div><button class="btn" disabled="" type="submit">Descubre su plan de protección <svg aria-hidden="true" class="icon"><use href="#i-arrow"></use></svg></button><p class="fine">Demostración académica. Sin comunicaciones comerciales.</p></form><div class="confirmation" hidden="" id="confirmacion" tabindex="-1"><div class="icon-wrap"><svg aria-hidden="true" class="icon"><use href="#i-check"></use></svg></div><h3>Solicitud simulada correctamente</h3><p role="status">No se ha enviado ni almacenado ningún dato. En un servicio real, el equipo contactaría contigo para conocer las necesidades de tu familia.</p><button class="btn secondary" id="reset" type="button">Volver a probar</button></div><noscript><p>Activa JavaScript para probar la simulación del formulario.</p></noscript></div></div></div></section>
 
-</main><footer class="footer"><div class="shell"><a aria-label="Siempre más, volver al inicio" class="brand" href="#contenido"><svg aria-hidden="true" class="brandmark"><use href="#i-brand"></use></svg><span style="color:var(--ink)">Siempre<span>+</span></span></a><p>Siempre+ es un concepto ficticio desarrollado para un ejercicio académico. Las coberturas y los servicios son propuestas pendientes de validación técnica, económica y contractual. Esta página no comercializa seguros ni recoge datos personales.</p></div></footer>
+</main><footer class="footer"><div class="shell"><a aria-label="Siempre más, volver al inicio" class="brand" href="#contenido"><svg aria-hidden="true" class="brandmark"><use href="#i-brand"></use></svg><span style="color:var(--ink)">Siempre<span>+</span></span></a><p>Siempre+ es una propuesta de protección familiar. Las coberturas, prestaciones y servicios están sujetos a definición contractual y disponibilidad. La solicitud de información de esta web es una demostración y no transmite datos.</p></div></footer>
 <script>
 'use strict';
 const form=document.getElementById('lead-form');
